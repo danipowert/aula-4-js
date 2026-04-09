@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loja de roupas</title>
+    <style>
+        body {
+            font-family: arial,sans-serif; 
+            padding: 20px;
+        }
+        .resultado {
+            margin: 10px 0;
+            padding: 10px;
+            background: #f0f0f0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Galeria</h2>
+    <button onclick="mostrarDetalhes('camiseta', 'R$ 49,90')">Camiseta</button>
+    <button onclick="mostrarDetalhes('calca', 'R$ 39,90')">Calça</button>
+    <button onclick="mostrarDetalhes('vestido', 'R$ 89,90')">Vestido</button>
+    <button onclick="mostrarDetalhes('moleton', 'R$ 99,90')">Moleton</button>
+    <div id="modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; background: rgba(0,0,0,0.5); padding: 50px;">
+        <div style="background: white; padding: 30px; max-width: 400px; margin: auto; border-radius: 10px; ">
+            <h3 id="modal-titulo"></h3>
+            <p id="modal-preco"></p>
+            <button onclick="fecharModal()">Fechar</button>
+        </div>
+    </div>
+    <div id="resultado" class="resultado"></div>
+    <script>
+        function mostrarDetalhes(titulo,preco) {
+            document.getElementById("modal-titulo").innerText = titulo;
+            document.getElementById("modal-preco").innerText = preco;
+            document.getElementById("modal").innerText = block;
+        }
+        function fecharModal() {
+            document.getElementById("modal").style.display = "nome"
+        }
+    </script>
+</body>
+</html>
